@@ -1,0 +1,80 @@
+# =========================================================
+# ADHD Planner — only ship source + build/release config.
+# Everything below is local-only and must not be pushed.
+# =========================================================
+
+# --- Claude / AI tooling ---------------------------------
+.claude/
+.claude-cache/
+.aider*
+.cursor/
+.windsurf/
+
+# --- IDE: JetBrains / Android Studio ---------------------
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# --- VS Code ---------------------------------------------
+.vscode/
+
+# --- Gradle ----------------------------------------------
+.gradle/
+build/
+**/build/
+out/
+**/out/
+local.properties
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# --- Kotlin / KSP ----------------------------------------
+.kotlin/
+*.hprof
+
+# --- Android build outputs / artifacts -------------------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.aar
+captures/
+.externalNativeBuild/
+.cxx/
+release/
+debug/
+app/release/
+app/debug/
+lint-results*.html
+lint-results*.xml
+lint-baseline.xml
+
+# --- Signing / secrets (NEVER commit) --------------------
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+**/google-services.json
+
+# --- Logs / temp -----------------------------------------
+*.log
+*.tmp
+*.swp
+*.bak
+
+# --- OS metadata -----------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Coverage / reports ----------------------------------
+coverage/
+*.coverage
+*.coveragexml
